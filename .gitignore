@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+generated/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+PREDICTIONS_RESTRICTED/

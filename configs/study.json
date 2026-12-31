@@ -1,0 +1,36 @@
+{
+  "encoders": [
+    "imagenet_resnet50",
+    "simclr_clean",
+    "dinov2_vitb14",
+    "raddino_vitb14",
+    "dinov3_vitl16"
+  ],
+  "aggregators": [
+    "mean_pooling",
+    "gated_abmil",
+    "transmil",
+    "dtfd_mil",
+    "triwin_context_mil",
+    "bilstm",
+    "bigru",
+    "temporal_cnn",
+    "axial_transformer"
+  ],
+  "seeds": [
+    7,
+    42,
+    2025
+  ],
+  "labels": 18,
+  "slices": 55,
+  "image_size": [
+    224,
+    224
+  ],
+  "bootstrap_resamples": 2000,
+  "internal_test_examinations": 2216,
+  "internal_test_patients": 1843,
+  "pretraining_boundary": "Clean excludes internal-test and official-split patients; Original does not",
+  "official_split": "same-hospital prior-pilot sensitivity analysis, no Clean downstream evaluation"
+}

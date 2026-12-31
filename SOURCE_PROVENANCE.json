@@ -1,0 +1,485 @@
+[
+  {
+    "file": "src/ka_fusion_mil/data/ct_rate_feature_cache.py",
+    "source": "src/ka_fusion_mil/data/ct_rate_feature_cache.py",
+    "source_sha256": "99228851e62f98cde56790b64fa7156eaaab30c2330c9ddde052cdaf48d8e4bf",
+    "public_sha256": "99228851e62f98cde56790b64fa7156eaaab30c2330c9ddde052cdaf48d8e4bf",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/public_representation_v1.py",
+    "source": "src/ka_fusion_mil/models/public_representation_v1.py",
+    "source_sha256": "5cd2d0e58313df5515ad4e7affad272283b9a78bdbf9f155ba9358479358ec37",
+    "public_sha256": "5cd2d0e58313df5515ad4e7affad272283b9a78bdbf9f155ba9358479358ec37",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/__init__.py",
+    "source": "src/ka_fusion_mil/models/__init__.py",
+    "source_sha256": "6d189f2d5ed7eb6f86d517813b85dcb78a19791e49b0a7a4313918351ccb9c56",
+    "public_sha256": "6d189f2d5ed7eb6f86d517813b85dcb78a19791e49b0a7a4313918351ccb9c56",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/windows.py",
+    "source": "src/ka_fusion_mil/models/windows.py",
+    "source_sha256": "8c689f80e0cb943c1108d7b39c31632aadd7af1876d7b6a1ce9996f96d65602f",
+    "public_sha256": "8c689f80e0cb943c1108d7b39c31632aadd7af1876d7b6a1ce9996f96d65602f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/__init__.py",
+    "source": "src/ka_fusion_mil/__init__.py",
+    "source_sha256": "e878a06a6ffdfa26dd1d797967283e030c74f395895f0d303674749ce5b6e75b",
+    "public_sha256": "e878a06a6ffdfa26dd1d797967283e030c74f395895f0d303674749ce5b6e75b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/pooling.py",
+    "source": "src/ka_fusion_mil/models/pooling.py",
+    "source_sha256": "afd176d05e8a1dcabc028285263469c2610ba7e94324596a1ec7bf048d58f22d",
+    "public_sha256": "afd176d05e8a1dcabc028285263469c2610ba7e94324596a1ec7bf048d58f22d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/triwin_context_mil.py",
+    "source": "src/ka_fusion_mil/models/triwin_context_mil.py",
+    "source_sha256": "f7b56686bcef2367e1c15579afa9686223b605558778fbc45ab2c2887c5db69a",
+    "public_sha256": "f7b56686bcef2367e1c15579afa9686223b605558778fbc45ab2c2887c5db69a",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/attention.py",
+    "source": "src/ka_fusion_mil/models/attention.py",
+    "source_sha256": "023dd2f6e8e77dd32b7c39217cdbc854abc85e6f4e19810687f61923ac217b41",
+    "public_sha256": "023dd2f6e8e77dd32b7c39217cdbc854abc85e6f4e19810687f61923ac217b41",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/v17_axial_residual.py",
+    "source": "src/ka_fusion_mil/models/v17_axial_residual.py",
+    "source_sha256": "1610b6ad279d9533aad7bf31bbd7094a1600ebc457301c408ab20b242a20d821",
+    "public_sha256": "1610b6ad279d9533aad7bf31bbd7094a1600ebc457301c408ab20b242a20d821",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/multiview_feature_mil.py",
+    "source": "src/ka_fusion_mil/models/multiview_feature_mil.py",
+    "source_sha256": "ce71e0b57dc7e401111295637ada1f53f61bb8ebd9eae3de08bce485b787c73d",
+    "public_sha256": "ce71e0b57dc7e401111295637ada1f53f61bb8ebd9eae3de08bce485b787c73d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/abmil.py",
+    "source": "src/ka_fusion_mil/external_baselines/abmil.py",
+    "source_sha256": "ef8178dac0a88f1389a9131ff2c8aa0ab7924d14bb5791d33f5f5ce5746257ac",
+    "public_sha256": "ef8178dac0a88f1389a9131ff2c8aa0ab7924d14bb5791d33f5f5ce5746257ac",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/__init__.py",
+    "source": "src/ka_fusion_mil/external_baselines/__init__.py",
+    "source_sha256": "beb68b60ec4cd53b24f01683719825d82fe498d001e9deedb0393bac2118b620",
+    "public_sha256": "beb68b60ec4cd53b24f01683719825d82fe498d001e9deedb0393bac2118b620",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/pinned_public.py",
+    "source": "src/ka_fusion_mil/external_baselines/pinned_public.py",
+    "source_sha256": "bc9f7cbe0b26de33fc1ac4ac70fa68b70900426af6a200db28f2eb09811f547b",
+    "public_sha256": "bc9f7cbe0b26de33fc1ac4ac70fa68b70900426af6a200db28f2eb09811f547b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/public_runner.py",
+    "source": "src/ka_fusion_mil/external_baselines/public_runner.py",
+    "source_sha256": "b161a13b90706d7600f05915752fa8019ed8994a2c28303e8f2aa1fd53524b0a",
+    "public_sha256": "b161a13b90706d7600f05915752fa8019ed8994a2c28303e8f2aa1fd53524b0a",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/ka_feature_control.py",
+    "source": "src/ka_fusion_mil/external_baselines/ka_feature_control.py",
+    "source_sha256": "0323f6ceaf54deb0e03bfc53f695d346d71add2b8033dc1eb14b8bb0562fecb4",
+    "public_sha256": "0323f6ceaf54deb0e03bfc53f695d346d71add2b8033dc1eb14b8bb0562fecb4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/classifiers.py",
+    "source": "src/ka_fusion_mil/models/classifiers.py",
+    "source_sha256": "0e2fe4324308665c279761ca9a29fbba25655daaeb3219a4aa332d803581d814",
+    "public_sha256": "0e2fe4324308665c279761ca9a29fbba25655daaeb3219a4aa332d803581d814",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/evaluation/public_benchmark.py",
+    "source": "src/ka_fusion_mil/evaluation/public_benchmark.py",
+    "source_sha256": "d63b880022ae158f1900954149814daa9edd36475904fc07c099bcebb5cd53d2",
+    "public_sha256": "d63b880022ae158f1900954149814daa9edd36475904fc07c099bcebb5cd53d2",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/evaluation/__init__.py",
+    "source": "src/ka_fusion_mil/evaluation/__init__.py",
+    "source_sha256": "ccf7a6f49e1610b89ba1f1f7515cfa38dcede51663e9f2f2c8c91911f489f1df",
+    "public_sha256": "ccf7a6f49e1610b89ba1f1f7515cfa38dcede51663e9f2f2c8c91911f489f1df",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/evaluation/profiling.py",
+    "source": "src/ka_fusion_mil/evaluation/profiling.py",
+    "source_sha256": "fd129eaf0c95e3c8c0adef1ebf22ff327e204872eaddad2ee9c37f66d7518f0f",
+    "public_sha256": "fd129eaf0c95e3c8c0adef1ebf22ff327e204872eaddad2ee9c37f66d7518f0f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/evaluation/metrics.py",
+    "source": "src/ka_fusion_mil/evaluation/metrics.py",
+    "source_sha256": "62aa746dcdc3e0c65f90bef15c2ae79c8070c589c26670d5f772ef0c4c94b2f5",
+    "public_sha256": "62aa746dcdc3e0c65f90bef15c2ae79c8070c589c26670d5f772ef0c4c94b2f5",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/utils.py",
+    "source": "src/ka_fusion_mil/utils.py",
+    "source_sha256": "f32e0b290ca1f5c0f4dfdc439c1911288cc41a6ea1e113b07e9b8e04848b5171",
+    "public_sha256": "f32e0b290ca1f5c0f4dfdc439c1911288cc41a6ea1e113b07e9b8e04848b5171",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/evaluation/features.py",
+    "source": "src/ka_fusion_mil/evaluation/features.py",
+    "source_sha256": "7a5c4b2825438f9c880ecb16ce1e966c4fa525e07326e41433d10cfe7abc14b3",
+    "public_sha256": "7a5c4b2825438f9c880ecb16ce1e966c4fa525e07326e41433d10cfe7abc14b3",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/external_baselines/data.py",
+    "source": "src/ka_fusion_mil/external_baselines/data.py",
+    "source_sha256": "771bd1954033bd0d271073d29300cc5cf99dbe8b1baeaa62ddf26e861ce23f98",
+    "public_sha256": "771bd1954033bd0d271073d29300cc5cf99dbe8b1baeaa62ddf26e861ce23f98",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/v13_dual_view_mil.py",
+    "source": "src/ka_fusion_mil/models/v13_dual_view_mil.py",
+    "source_sha256": "0ed8cbdca5305c557fce86da726f88d5826dcaccfb070639878fa44dcaab9519",
+    "public_sha256": "0ed8cbdca5305c557fce86da726f88d5826dcaccfb070639878fa44dcaab9519",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/network.py",
+    "source": "src/ka_fusion_mil/models/network.py",
+    "source_sha256": "686e41279f005dddd1b8e6e5d4fa2f991bdd4f69e79c406d24daf81251dcb3f6",
+    "public_sha256": "686e41279f005dddd1b8e6e5d4fa2f991bdd4f69e79c406d24daf81251dcb3f6",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/fusion.py",
+    "source": "src/ka_fusion_mil/models/fusion.py",
+    "source_sha256": "be9b2a55e74f8d6bd42e08e7a6211dfd55eef38c3a7bcd42f8300a2e798dbcc4",
+    "public_sha256": "be9b2a55e74f8d6bd42e08e7a6211dfd55eef38c3a7bcd42f8300a2e798dbcc4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/experimental.py",
+    "source": "src/ka_fusion_mil/models/experimental.py",
+    "source_sha256": "b7639a75cee505e8a8f7b10717f5a8517226e97c2706898725d5c260899eb5c8",
+    "public_sha256": "b7639a75cee505e8a8f7b10717f5a8517226e97c2706898725d5c260899eb5c8",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/backbones.py",
+    "source": "src/ka_fusion_mil/models/backbones.py",
+    "source_sha256": "2cd0602393c38388ddc22bf0cbee0a9034ed3bd2a6bac59a8b768f9b93395f18",
+    "public_sha256": "2cd0602393c38388ddc22bf0cbee0a9034ed3bd2a6bac59a8b768f9b93395f18",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/public_encoder.py",
+    "source": "src/ka_fusion_mil/models/public_encoder.py",
+    "source_sha256": "370e1e543a03749be891d152f4eaa5503793f52c0b00d393a8eb9c75a31d1fd9",
+    "public_sha256": "370e1e543a03749be891d152f4eaa5503793f52c0b00d393a8eb9c75a31d1fd9",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/public_pretraining.py",
+    "source": "src/ka_fusion_mil/data/public_pretraining.py",
+    "source_sha256": "07ae161a0f1ff4357f69afad61d7b34f52d0d8d65641710a0393d167aa4925ee",
+    "public_sha256": "07ae161a0f1ff4357f69afad61d7b34f52d0d8d65641710a0393d167aa4925ee",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/dataset.py",
+    "source": "src/ka_fusion_mil/data/dataset.py",
+    "source_sha256": "570771ff315f382647cd52d994a9e6add023e57f33c6f36ee6c5746d8fd29f92",
+    "public_sha256": "570771ff315f382647cd52d994a9e6add023e57f33c6f36ee6c5746d8fd29f92",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/__init__.py",
+    "source": "src/ka_fusion_mil/data/__init__.py",
+    "source_sha256": "743c2a7d10fafc8cf242a1bbd34c76d958923dd518d092e824b127f8a797ba77",
+    "public_sha256": "743c2a7d10fafc8cf242a1bbd34c76d958923dd518d092e824b127f8a797ba77",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/public_benchmark.py",
+    "source": "src/ka_fusion_mil/data/public_benchmark.py",
+    "source_sha256": "d17bf5beed0be56a2b68f5a7f2050557c591845f427e6c9de9bd73b2b90d2cf1",
+    "public_sha256": "d17bf5beed0be56a2b68f5a7f2050557c591845f427e6c9de9bd73b2b90d2cf1",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/loaders.py",
+    "source": "src/ka_fusion_mil/data/loaders.py",
+    "source_sha256": "f0969c1996df8290bc108820ea38ff63c8e0129b0448808d386107b66ed74bb3",
+    "public_sha256": "f0969c1996df8290bc108820ea38ff63c8e0129b0448808d386107b66ed74bb3",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/public_input_views.py",
+    "source": "src/ka_fusion_mil/data/public_input_views.py",
+    "source_sha256": "ddf654d69221083ae7133a6385867e7efb51dfad33d89de6cb1f8083f2aae38a",
+    "public_sha256": "ddf654d69221083ae7133a6385867e7efb51dfad33d89de6cb1f8083f2aae38a",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/public_representation_v1_formal.py",
+    "source": "src/ka_fusion_mil/training/public_representation_v1_formal.py",
+    "source_sha256": "df23121d71e325bf9b82fbcd73a8c28a3d677cd27429dfde0be8f948accdb9bc",
+    "public_sha256": "df23121d71e325bf9b82fbcd73a8c28a3d677cd27429dfde0be8f948accdb9bc",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/public_representation_v1_reconciliation.py",
+    "source": "src/ka_fusion_mil/data/public_representation_v1_reconciliation.py",
+    "source_sha256": "7d8837c2999a37068ba0d7b365fc0911d2db13f3f8ce2f0ce1f27f6f6c2c7a30",
+    "public_sha256": "7d8837c2999a37068ba0d7b365fc0911d2db13f3f8ce2f0ce1f27f6f6c2c7a30",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/radgenome.py",
+    "source": "src/ka_fusion_mil/data/radgenome.py",
+    "source_sha256": "8acb7826104c080a2211ce8ab0d7b59aa69ce31007ff50128dfc327e1b1891dd",
+    "public_sha256": "8acb7826104c080a2211ce8ab0d7b59aa69ce31007ff50128dfc327e1b1891dd",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/__init__.py",
+    "source": "src/ka_fusion_mil/training/__init__.py",
+    "source_sha256": "925ef8bc8658fc55e017fc77ce43d727f786056e32e0ce34c96da55afe76727c",
+    "public_sha256": "925ef8bc8658fc55e017fc77ce43d727f786056e32e0ce34c96da55afe76727c",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/public_v1.py",
+    "source": "src/ka_fusion_mil/training/public_v1.py",
+    "source_sha256": "115af2682e3746d270c11f43aec7727040c74c07237081f8f0ee59c20a0691dd",
+    "public_sha256": "115af2682e3746d270c11f43aec7727040c74c07237081f8f0ee59c20a0691dd",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/trainer.py",
+    "source": "src/ka_fusion_mil/training/trainer.py",
+    "source_sha256": "22e5d8811085c87c48d3e7bd617c51cd7027dee9eb7af5c42af7a5e0737beee9",
+    "public_sha256": "22e5d8811085c87c48d3e7bd617c51cd7027dee9eb7af5c42af7a5e0737beee9",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/consistency.py",
+    "source": "src/ka_fusion_mil/training/consistency.py",
+    "source_sha256": "f34c7873e445378f898bd4a8ca2a854b1ba393f55d4ea0b3a92e9dc1e02568b2",
+    "public_sha256": "f34c7873e445378f898bd4a8ca2a854b1ba393f55d4ea0b3a92e9dc1e02568b2",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/losses.py",
+    "source": "src/ka_fusion_mil/training/losses.py",
+    "source_sha256": "8409a381f3442e89cc404fc30aea350bdebb56a80abb669d6216b91b08085d64",
+    "public_sha256": "8409a381f3442e89cc404fc30aea350bdebb56a80abb669d6216b91b08085d64",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/formal_variants.py",
+    "source": "src/ka_fusion_mil/training/formal_variants.py",
+    "source_sha256": "c529b2968a6392eb2cb994012f25be5454fa685d7f8fa39398e34f008d9c2efc",
+    "public_sha256": "c529b2968a6392eb2cb994012f25be5454fa685d7f8fa39398e34f008d9c2efc",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/improved.py",
+    "source": "src/ka_fusion_mil/training/improved.py",
+    "source_sha256": "4a212f4ac3176298319ca5a05858bb5ae3f80f82157d73c71040b35882036d81",
+    "public_sha256": "4a212f4ac3176298319ca5a05858bb5ae3f80f82157d73c71040b35882036d81",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/ema.py",
+    "source": "src/ka_fusion_mil/training/ema.py",
+    "source_sha256": "94a2288385a39246d8ec06accd4c10cd9b92193c6f96af6b0894263e45a3573d",
+    "public_sha256": "94a2288385a39246d8ec06accd4c10cd9b92193c6f96af6b0894263e45a3573d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/contrastive.py",
+    "source": "src/ka_fusion_mil/training/contrastive.py",
+    "source_sha256": "db1eb8c4e6dffcf90d7268663bd1ae251bfb545fb1bef30d9b99327c7a231b4d",
+    "public_sha256": "db1eb8c4e6dffcf90d7268663bd1ae251bfb545fb1bef30d9b99327c7a231b4d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/visualization/paper_figures.py",
+    "source": "src/ka_fusion_mil/visualization/paper_figures.py",
+    "source_sha256": "e5e22d2976e7f002f2abfd1a18c58ced488e8d80febe44b1ec0978afd65d44bf",
+    "public_sha256": "e5e22d2976e7f002f2abfd1a18c58ced488e8d80febe44b1ec0978afd65d44bf",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/visualization/__init__.py",
+    "source": "src/ka_fusion_mil/visualization/__init__.py",
+    "source_sha256": "d48b468d00bd1ea0bf7e75c87389b6d530b4363606e5c543bbeab6b57fc4ca9f",
+    "public_sha256": "d48b468d00bd1ea0bf7e75c87389b6d530b4363606e5c543bbeab6b57fc4ca9f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/visualization/interpretability.py",
+    "source": "src/ka_fusion_mil/visualization/interpretability.py",
+    "source_sha256": "673bf9ea2b57228559302d08612b31b2415bb613774d12fbbd82de0131a95e32",
+    "public_sha256": "673bf9ea2b57228559302d08612b31b2415bb613774d12fbbd82de0131a95e32",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/comparison.py",
+    "source": "src/ka_fusion_mil/training/comparison.py",
+    "source_sha256": "08e5e2c78640b0f2063b74cfdd67d7e22138ee751ad8eeb380ef15d8e5d77e01",
+    "public_sha256": "08e5e2c78640b0f2063b74cfdd67d7e22138ee751ad8eeb380ef15d8e5d77e01",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/training/ct_rate_cross_task.py",
+    "source": "src/ka_fusion_mil/training/ct_rate_cross_task.py",
+    "source_sha256": "1d580eb430fca76d0e191a50fe4e54756e82b4331abe1bf870b32ae08e01ce02",
+    "public_sha256": "1d580eb430fca76d0e191a50fe4e54756e82b4331abe1bf870b32ae08e01ce02",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/models/sequence_baselines.py",
+    "source": "src/ka_fusion_mil/models/sequence_baselines.py",
+    "source_sha256": "756af467262f022f34ba0f52309d443f9afbb559da50302e62a0b01b18e5ba8a",
+    "public_sha256": "756af467262f022f34ba0f52309d443f9afbb559da50302e62a0b01b18e5ba8a",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/ct_rate_spacing.py",
+    "source": "src/ka_fusion_mil/data/ct_rate_spacing.py",
+    "source_sha256": "bb29b04710e45db6f723394c6e9844d386ed8fdcc1dd9916140d15372113aac4",
+    "public_sha256": "bb29b04710e45db6f723394c6e9844d386ed8fdcc1dd9916140d15372113aac4",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/ct_rate_cross_task.py",
+    "source": "src/ka_fusion_mil/data/ct_rate_cross_task.py",
+    "source_sha256": "33bd5db492f4e4f9b8caa560c73e2e406c7619ab0a81798fe901395b171ff64d",
+    "public_sha256": "33bd5db492f4e4f9b8caa560c73e2e406c7619ab0a81798fe901395b171ff64d",
+    "change": "byte-identical"
+  },
+  {
+    "file": "src/ka_fusion_mil/data/ct_rate_coverage_subset.py",
+    "source": "src/ka_fusion_mil/data/ct_rate_coverage_subset.py",
+    "source_sha256": "d65add51eb0765cd14b620c3d1dccffb6086d1d9c4d81b5822009bdd2048411b",
+    "public_sha256": "d65add51eb0765cd14b620c3d1dccffb6086d1d9c4d81b5822009bdd2048411b",
+    "change": "byte-identical"
+  },
+  {
+    "file": "scripts/run_ct_rate_cross_task.py",
+    "source": "scripts/run_ct_rate_cross_task.py",
+    "source_sha256": "6211a9aae47cc210c71979a4d5d3e05b2f8d41213cbae7d14b1b977f059f62fc",
+    "public_sha256": "6211a9aae47cc210c71979a4d5d3e05b2f8d41213cbae7d14b1b977f059f62fc",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference_workflows/simclr_clean/train_encoder.py",
+    "source": "05_validation/simclr_clean/train_encoder.py",
+    "source_sha256": "5bb4e62cd4ee97002bf561915492d868e47676172d1af0e86454c1e3e4a59f1f",
+    "public_sha256": "5bb4e62cd4ee97002bf561915492d868e47676172d1af0e86454c1e3e4a59f1f",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference_workflows/simclr_clean/preflight.py",
+    "source": "05_validation/simclr_clean/preflight.py",
+    "source_sha256": "595d2376ff015b022f3f659ebaa8fe73f0eabb5741d3710709265c52dcb3fb4f",
+    "public_sha256": "ca3d1cb3b09ac50ea75f3319fe8fd958de9d6a1f559bd543f6b87a04cbd46672",
+    "change": "local path redaction only"
+  },
+  {
+    "file": "reference_workflows/simclr_clean_extension/bootstrap_panels_v3.py",
+    "source": "05_validation/simclr_clean_extension/bootstrap_panels_v3.py",
+    "source_sha256": "d7fcb2c7545e6e73657452de6db535dc2cbae33a9f1dc23cb2914f74de4c8388",
+    "public_sha256": "d7fcb2c7545e6e73657452de6db535dc2cbae33a9f1dc23cb2914f74de4c8388",
+    "change": "byte-identical"
+  },
+  {
+    "file": "reference_workflows/simclr_clean_extension/reconstruct_predictions_v3.py",
+    "source": "05_validation/simclr_clean_extension/reconstruct_predictions_v3.py",
+    "source_sha256": "290622df51128e1ac85d9e4b1295eedcdfa3049b8bdb082d9ac68d43eb3fbf01",
+    "public_sha256": "8172f028f56ab476423baf03a88b89f7d945e9f77c6736d2582d10684454e096",
+    "change": "local path redaction only"
+  },
+  {
+    "file": "reference_workflows/simclr_clean_extension/analyze_full_matrix.py",
+    "source": "05_validation/simclr_clean_extension/analyze_full_matrix.py",
+    "source_sha256": "338906dd711e10564c5b1bf6c95e777aaa1bddf0edd3e8bf84c7ffdaaec639ee",
+    "public_sha256": "46fb5e172d7afeb8feedfad61a34140553a7fe6f487c6c98f3c684b9b88c7c2b",
+    "change": "local path redaction only"
+  },
+  {
+    "file": "reference_workflows/simclr_clean_extension/bootstrap_transfer_clean.py",
+    "source": "05_validation/simclr_clean_extension/bootstrap_transfer_clean.py",
+    "source_sha256": "e246e71b1caaf67508d824a45480e822fdc327e5238285c90959d3cbea526745",
+    "public_sha256": "097d20903902a25f0217ff6f308698c5594fb3b9049db26cfdee62f1d982f1af",
+    "change": "local path redaction only"
+  },
+  {
+    "file": "results/CLEAN_PANEL_RESULTS.json",
+    "source": "PRL_FINAL_V3_RELEASE/CLEAN_PANEL_RESULTS.json",
+    "source_sha256": "e15312456df238b35f48d6e586c6cfe651fcc3837cda84c344b399efb8c35efe",
+    "public_sha256": "5fe05e4f2a2752d08d743edcb2215f9bd769d0698f6a234a049aa21f1af2b691",
+    "removed_metadata_fields": [
+      "computed_arms",
+      "elapsed_cpu_wall_seconds",
+      "inference_manifest_sha256",
+      "reused_historical_draws",
+      "source_records"
+    ],
+    "scientific_values": "unchanged"
+  },
+  {
+    "file": "results/CLEAN_FULL_MATRIX.json",
+    "source": "PRL_WORK/05_validation/simclr_clean_extension/CLEAN_FULL_MATRIX.json",
+    "source_sha256": "29f45fb546b63e99d85f9170e6ecdb836a76100bdc8bb8191e5932e2ef8b8b5b",
+    "public_sha256": "ddab62289d4c89bd648f70f5e031bb1d6fe60ca74e317f1132b87cbb37f8c48e",
+    "removed_metadata_fields": [
+      "source_records"
+    ],
+    "scientific_values": "unchanged"
+  },
+  {
+    "file": "results/CLEAN_TRANSFER_BOOTSTRAP.json",
+    "source": "PRL_WORK/05_validation/simclr_clean_extension/CLEAN_TRANSFER_BOOTSTRAP.json",
+    "source_sha256": "5c86930b69eecb6f4e368e91a5550cbce86c7c073dd4952855a2efd437757084",
+    "public_sha256": "7b40a102f6bdb2d2f5cac8090fdc0a9986409fc6c65856c1638be30b268a0f6e",
+    "removed_metadata_fields": [
+      "elapsed_cpu_seconds",
+      "proof"
+    ],
+    "scientific_values": "unchanged"
+  },
+  {
+    "file": "scripts/build_graphical_abstract.py",
+    "source": "02_figures/build_graphical_abstract_final.py",
+    "source_sha256": "e85fcc9d51ba765a560f024681efafc97db0c0f8baa1ddf178dfb119b057c5c7",
+    "public_sha256": "4e938e5d72ff19a2ec999b1d4e63a67b00f5875efd708242fb6ea3e0c2e397dc",
+    "change": "repository-relative input/output only; drawing and values unchanged"
+  }
+]

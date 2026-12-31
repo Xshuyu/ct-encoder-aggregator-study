@@ -1,0 +1,2038 @@
+{
+  "aggregators": [
+    "mean_pooling",
+    "gated_abmil",
+    "transmil",
+    "dtfd_mil",
+    "triwin_context_mil",
+    "bilstm",
+    "bigru",
+    "temporal_cnn",
+    "axial_transformer"
+  ],
+  "encoders": [
+    "imagenet_resnet50",
+    "simclr_clean",
+    "dinov2_vitb14",
+    "raddino_vitb14",
+    "dinov3_vitl16"
+  ],
+  "kendall_tau": {
+    "test": [
+      [
+        1.0,
+        0.3333333333333333,
+        0.611111111111111,
+        0.7222222222222222,
+        0.5
+      ],
+      [
+        0.3333333333333333,
+        1.0,
+        0.16666666666666666,
+        0.05555555555555555,
+        0.05555555555555555
+      ],
+      [
+        0.611111111111111,
+        0.16666666666666666,
+        1.0,
+        0.6666666666666666,
+        0.5555555555555556
+      ],
+      [
+        0.7222222222222222,
+        0.05555555555555555,
+        0.6666666666666666,
+        1.0,
+        0.7777777777777778
+      ],
+      [
+        0.5,
+        0.05555555555555555,
+        0.5555555555555556,
+        0.7777777777777778,
+        1.0
+      ]
+    ],
+    "validation": [
+      [
+        1.0,
+        0.2222222222222222,
+        0.6666666666666666,
+        0.7777777777777778,
+        0.4444444444444444
+      ],
+      [
+        0.2222222222222222,
+        1.0,
+        0.2222222222222222,
+        0.0,
+        0.3333333333333333
+      ],
+      [
+        0.6666666666666666,
+        0.2222222222222222,
+        1.0,
+        0.5555555555555556,
+        0.2222222222222222
+      ],
+      [
+        0.7777777777777778,
+        0.0,
+        0.5555555555555556,
+        1.0,
+        0.5555555555555556
+      ],
+      [
+        0.4444444444444444,
+        0.3333333333333333,
+        0.2222222222222222,
+        0.5555555555555556,
+        1.0
+      ]
+    ]
+  },
+  "means": {
+    "dinov2_vitb14": {
+      "axial_transformer": {
+        "test": {
+          "ap": 0.4708573463885023,
+          "auroc": 0.7967751072625306
+        },
+        "validation": {
+          "ap": 0.47115952400846517,
+          "auroc": 0.7896509938108149
+        }
+      },
+      "bigru": {
+        "test": {
+          "ap": 0.4868314245666235,
+          "auroc": 0.8031456106788034
+        },
+        "validation": {
+          "ap": 0.48837735066804583,
+          "auroc": 0.7983147058460776
+        }
+      },
+      "bilstm": {
+        "test": {
+          "ap": 0.48422166812724077,
+          "auroc": 0.8007860745465879
+        },
+        "validation": {
+          "ap": 0.4826131333985789,
+          "auroc": 0.7964829474539904
+        }
+      },
+      "dtfd_mil": {
+        "test": {
+          "ap": 0.487645047451569,
+          "auroc": 0.8032330457794822
+        },
+        "validation": {
+          "ap": 0.48787602241205247,
+          "auroc": 0.7967602324128028
+        }
+      },
+      "gated_abmil": {
+        "test": {
+          "ap": 0.48547194314030906,
+          "auroc": 0.8024941100332716
+        },
+        "validation": {
+          "ap": 0.48428302023771064,
+          "auroc": 0.7954104680656999
+        }
+      },
+      "mean_pooling": {
+        "test": {
+          "ap": 0.4771769904814687,
+          "auroc": 0.7968082175254296
+        },
+        "validation": {
+          "ap": 0.47060974792145727,
+          "auroc": 0.7906770553920501
+        }
+      },
+      "temporal_cnn": {
+        "test": {
+          "ap": 0.4811978141408391,
+          "auroc": 0.800285133683893
+        },
+        "validation": {
+          "ap": 0.4826601497837589,
+          "auroc": 0.7923776640714266
+        }
+      },
+      "transmil": {
+        "test": {
+          "ap": 0.48557800101213866,
+          "auroc": 0.8042938178676197
+        },
+        "validation": {
+          "ap": 0.48718416077550597,
+          "auroc": 0.7986455291273685
+        }
+      },
+      "triwin_context_mil": {
+        "test": {
+          "ap": 0.47011840307692393,
+          "auroc": 0.7929542650720047
+        },
+        "validation": {
+          "ap": 0.4760386546796092,
+          "auroc": 0.7880060876875711
+        }
+      }
+    },
+    "dinov3_vitl16": {
+      "axial_transformer": {
+        "test": {
+          "ap": 0.47909038665440834,
+          "auroc": 0.8016961588408854
+        },
+        "validation": {
+          "ap": 0.4813700202188545,
+          "auroc": 0.797466794781072
+        }
+      },
+      "bigru": {
+        "test": {
+          "ap": 0.49620635791014994,
+          "auroc": 0.8087485999019582
+        },
+        "validation": {
+          "ap": 0.4977572947402974,
+          "auroc": 0.8030874734546443
+        }
+      },
+      "bilstm": {
+        "test": {
+          "ap": 0.4940083447625316,
+          "auroc": 0.8086361667592766
+        },
+        "validation": {
+          "ap": 0.4956133141764016,
+          "auroc": 0.80320468473818
+        }
+      },
+      "dtfd_mil": {
+        "test": {
+          "ap": 0.5028085142994221,
+          "auroc": 0.812485659199502
+        },
+        "validation": {
+          "ap": 0.5044736414671959,
+          "auroc": 0.8065648186500718
+        }
+      },
+      "gated_abmil": {
+        "test": {
+          "ap": 0.4979036976070737,
+          "auroc": 0.8105256638656304
+        },
+        "validation": {
+          "ap": 0.49862406428609163,
+          "auroc": 0.8054888250490644
+        }
+      },
+      "mean_pooling": {
+        "test": {
+          "ap": 0.4728391165188513,
+          "auroc": 0.7995794830804269
+        },
+        "validation": {
+          "ap": 0.46631902016897386,
+          "auroc": 0.7922510832275793
+        }
+      },
+      "temporal_cnn": {
+        "test": {
+          "ap": 0.494377628372518,
+          "auroc": 0.8090197565564925
+        },
+        "validation": {
+          "ap": 0.4925899823962975,
+          "auroc": 0.8038654888574858
+        }
+      },
+      "transmil": {
+        "test": {
+          "ap": 0.49421523743713625,
+          "auroc": 0.809122189904669
+        },
+        "validation": {
+          "ap": 0.504145530826655,
+          "auroc": 0.8029002875756581
+        }
+      },
+      "triwin_context_mil": {
+        "test": {
+          "ap": 0.4881025331938256,
+          "auroc": 0.8067936673453827
+        },
+        "validation": {
+          "ap": 0.4867360049043694,
+          "auroc": 0.8014558019078551
+        }
+      }
+    },
+    "imagenet_resnet50": {
+      "axial_transformer": {
+        "test": {
+          "ap": 0.45549852461755375,
+          "auroc": 0.7885206244324469
+        },
+        "validation": {
+          "ap": 0.4617252801497784,
+          "auroc": 0.7807667067135483
+        }
+      },
+      "bigru": {
+        "test": {
+          "ap": 0.4683485503418848,
+          "auroc": 0.793889099359298
+        },
+        "validation": {
+          "ap": 0.4754183766736473,
+          "auroc": 0.7881359360281684
+        }
+      },
+      "bilstm": {
+        "test": {
+          "ap": 0.4651519368027083,
+          "auroc": 0.7913019406167096
+        },
+        "validation": {
+          "ap": 0.47130773018248373,
+          "auroc": 0.7871884308206227
+        }
+      },
+      "dtfd_mil": {
+        "test": {
+          "ap": 0.46420637599951853,
+          "auroc": 0.7931115981858982
+        },
+        "validation": {
+          "ap": 0.4721477104556596,
+          "auroc": 0.7884716689129734
+        }
+      },
+      "gated_abmil": {
+        "test": {
+          "ap": 0.46674500131227037,
+          "auroc": 0.793202962075696
+        },
+        "validation": {
+          "ap": 0.47466150592211276,
+          "auroc": 0.7870114808927614
+        }
+      },
+      "mean_pooling": {
+        "test": {
+          "ap": 0.45003575524743866,
+          "auroc": 0.7857417230992428
+        },
+        "validation": {
+          "ap": 0.44813473303434026,
+          "auroc": 0.7804992681237141
+        }
+      },
+      "temporal_cnn": {
+        "test": {
+          "ap": 0.46178946717103453,
+          "auroc": 0.7899864397988371
+        },
+        "validation": {
+          "ap": 0.46934413356005966,
+          "auroc": 0.7858971353261055
+        }
+      },
+      "transmil": {
+        "test": {
+          "ap": 0.4693847701507146,
+          "auroc": 0.7934175092601057
+        },
+        "validation": {
+          "ap": 0.4737031109460378,
+          "auroc": 0.7884685748012051
+        }
+      },
+      "triwin_context_mil": {
+        "test": {
+          "ap": 0.46283728858049655,
+          "auroc": 0.7909703952248466
+        },
+        "validation": {
+          "ap": 0.4706239060255802,
+          "auroc": 0.7865664307071791
+        }
+      }
+    },
+    "raddino_vitb14": {
+      "axial_transformer": {
+        "test": {
+          "ap": 0.4818938036701224,
+          "auroc": 0.7984964307067669
+        },
+        "validation": {
+          "ap": 0.48840149711499187,
+          "auroc": 0.7938469668553836
+        }
+      },
+      "bigru": {
+        "test": {
+          "ap": 0.49777579964151936,
+          "auroc": 0.8083854411027777
+        },
+        "validation": {
+          "ap": 0.5071956792180137,
+          "auroc": 0.8021485874689269
+        }
+      },
+      "bilstm": {
+        "test": {
+          "ap": 0.496141948665573,
+          "auroc": 0.807321635174667
+        },
+        "validation": {
+          "ap": 0.5065878482638124,
+          "auroc": 0.8012525707221638
+        }
+      },
+      "dtfd_mil": {
+        "test": {
+          "ap": 0.507270075704649,
+          "auroc": 0.8127677836583811
+        },
+        "validation": {
+          "ap": 0.5145087194495936,
+          "auroc": 0.8085105131636247
+        }
+      },
+      "gated_abmil": {
+        "test": {
+          "ap": 0.5025265962642073,
+          "auroc": 0.8099186024813144
+        },
+        "validation": {
+          "ap": 0.5088901048023867,
+          "auroc": 0.8043154293395571
+        }
+      },
+      "mean_pooling": {
+        "test": {
+          "ap": 0.4760167176502022,
+          "auroc": 0.798176238161403
+        },
+        "validation": {
+          "ap": 0.47507679744239356,
+          "auroc": 0.7940497768293119
+        }
+      },
+      "temporal_cnn": {
+        "test": {
+          "ap": 0.49276402179549345,
+          "auroc": 0.8045956722383063
+        },
+        "validation": {
+          "ap": 0.5038461103212895,
+          "auroc": 0.7989415860730755
+        }
+      },
+      "transmil": {
+        "test": {
+          "ap": 0.4986925533912263,
+          "auroc": 0.8107114790190441
+        },
+        "validation": {
+          "ap": 0.5053241888629453,
+          "auroc": 0.8037584375833471
+        }
+      },
+      "triwin_context_mil": {
+        "test": {
+          "ap": 0.49217767519370303,
+          "auroc": 0.8048870180372335
+        },
+        "validation": {
+          "ap": 0.5018539929329658,
+          "auroc": 0.7991149205536227
+        }
+      }
+    },
+    "simclr_clean": {
+      "axial_transformer": {
+        "test": {
+          "ap": 0.43948249825834157,
+          "auroc": 0.7739035164051833
+        },
+        "validation": {
+          "ap": 0.44258453006051973,
+          "auroc": 0.7690105323942106
+        }
+      },
+      "bigru": {
+        "test": {
+          "ap": 0.45006918603719426,
+          "auroc": 0.7793892578615241
+        },
+        "validation": {
+          "ap": 0.4503667776923728,
+          "auroc": 0.7726229908003786
+        }
+      },
+      "bilstm": {
+        "test": {
+          "ap": 0.44945289040260833,
+          "auroc": 0.780430487851442
+        },
+        "validation": {
+          "ap": 0.4497316572716617,
+          "auroc": 0.7719625920087909
+        }
+      },
+      "dtfd_mil": {
+        "test": {
+          "ap": 0.44434967070731163,
+          "auroc": 0.7766007206722048
+        },
+        "validation": {
+          "ap": 0.4450193829695718,
+          "auroc": 0.7691743547316328
+        }
+      },
+      "gated_abmil": {
+        "test": {
+          "ap": 0.44515312931113765,
+          "auroc": 0.776829882345833
+        },
+        "validation": {
+          "ap": 0.44454363001305164,
+          "auroc": 0.7699489128361435
+        }
+      },
+      "mean_pooling": {
+        "test": {
+          "ap": 0.43674642506556427,
+          "auroc": 0.7747695537440853
+        },
+        "validation": {
+          "ap": 0.43797232496341365,
+          "auroc": 0.76801467249473
+        }
+      },
+      "temporal_cnn": {
+        "test": {
+          "ap": 0.4474445690275787,
+          "auroc": 0.7794730611008752
+        },
+        "validation": {
+          "ap": 0.4505861752202901,
+          "auroc": 0.7733853216058415
+        }
+      },
+      "transmil": {
+        "test": {
+          "ap": 0.4476612479447128,
+          "auroc": 0.7791436021241439
+        },
+        "validation": {
+          "ap": 0.4464483203435415,
+          "auroc": 0.7718272421478691
+        }
+      },
+      "triwin_context_mil": {
+        "test": {
+          "ap": 0.44409864925582293,
+          "auroc": 0.7769526779527974
+        },
+        "validation": {
+          "ap": 0.4460879155729108,
+          "auroc": 0.7705799023188191
+        }
+      }
+    }
+  },
+  "oracle_regret": {
+    "test": [
+      [
+        0.0,
+        0.0010412299899178468,
+        0.0011482071888162526,
+        0.004382342555603436,
+        0.0037370592975437544
+      ],
+      [
+        0.0025871587425884135,
+        0.0,
+        0.0035077433210317643,
+        0.005446148483714053,
+        0.003849492440225366
+      ],
+      [
+        0.0004715900991922872,
+        0.0012868857272980705,
+        0.0,
+        0.0020563046393370366,
+        0.003363469294832999
+      ],
+      [
+        0.0007775011733998083,
+        0.00382976717923722,
+        0.001060772088137485,
+        0.0,
+        0.0
+      ],
+      [
+        0.0007775011733998083,
+        0.00382976717923722,
+        0.001060772088137485,
+        0.0,
+        0.0
+      ]
+    ],
+    "validation": [
+      [
+        0.0,
+        0.004210966874208744,
+        0.0018852967145657207,
+        0.0,
+        0.0
+      ],
+      [
+        0.0025745335868678776,
+        0.0,
+        0.006267865055941901,
+        0.009568927090549129,
+        0.002699329792586025
+      ],
+      [
+        3.094111768242591e-06,
+        0.0015580794579723722,
+        0.0,
+        0.0047520755802775705,
+        0.0036645310744136683
+      ],
+      [
+        0.0,
+        0.004210966874208744,
+        0.0018852967145657207,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.004210966874208744,
+        0.0018852967145657207,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "patient_bootstrap_ci": null,
+  "scope": "triwindow; Clean replaces original exposed SimCLR for 9-aggregator matrix",
+  "seeds": [
+    7,
+    42,
+    2025
+  ],
+  "status": "complete_from_verified_records",
+  "transfer_pairs": [
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.002416908828483999,
+        "auroc": 0.0031251583870610666
+      },
+      "source": "simclr_clean",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46178946717103453,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.46420637599951853,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7899864397988371,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.7931115981858982,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "transmil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": -0.005178394151196086,
+        "auroc": -0.00030591107420752106
+      },
+      "source": "dinov2_vitb14",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4693847701507146,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.46420637599951853,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7934175092601057,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.7931115981858982,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "raddino_vitb14",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46420637599951853,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.46420637599951853,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7931115981858982,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.7931115981858982,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "dinov3_vitl16",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46420637599951853,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.46420637599951853,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7931115981858982,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.7931115981858982,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0030948983202670477,
+        "auroc": 0.0028723404286704612
+      },
+      "source": "imagenet_resnet50",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.44434967070731163,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7766007206722048,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "transmil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": -0.00021667891713411658,
+        "auroc": 0.00032945897673131164
+      },
+      "source": "dinov2_vitb14",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4476612479447128,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7791436021241439,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0030948983202670477,
+        "auroc": 0.0028723404286704612
+      },
+      "source": "raddino_vitb14",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.44434967070731163,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7766007206722048,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0030948983202670477,
+        "auroc": 0.0028723404286704612
+      },
+      "source": "dinov3_vitl16",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.44434967070731163,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7766007206722048,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "transmil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": -0.0020670464394303423,
+        "auroc": 0.001060772088137485
+      },
+      "source": "imagenet_resnet50",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.487645047451569,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.48557800101213866,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8032330457794822,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8042938178676197,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "transmil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.004380186871299541,
+        "auroc": 0.004008684183726685
+      },
+      "source": "simclr_clean",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4811978141408391,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.48557800101213866,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.800285133683893,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8042938178676197,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "transmil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": -0.0020670464394303423,
+        "auroc": 0.001060772088137485
+      },
+      "source": "raddino_vitb14",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.487645047451569,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.48557800101213866,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8032330457794822,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8042938178676197,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "transmil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": -0.0020670464394303423,
+        "auroc": 0.001060772088137485
+      },
+      "source": "dinov3_vitl16",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.487645047451569,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.48557800101213866,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8032330457794822,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8042938178676197,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "imagenet_resnet50",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.507270075704649,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8127677836583811,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.014506053909155547,
+        "auroc": 0.00817211142007479
+      },
+      "source": "simclr_clean",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49276402179549345,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8045956722383063,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "transmil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.00857752231342268,
+        "auroc": 0.0020563046393370366
+      },
+      "source": "dinov2_vitb14",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4986925533912263,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8107114790190441,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "dinov3_vitl16",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.507270075704649,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8127677836583811,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "imagenet_resnet50",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.5028085142994221,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.5028085142994221
+        },
+        "auroc": {
+          "cross_encoder": 0.812485659199502,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.812485659199502
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.008430885926904108,
+        "auroc": 0.0034659026430094997
+      },
+      "source": "simclr_clean",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.494377628372518,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.5028085142994221
+        },
+        "auroc": {
+          "cross_encoder": 0.8090197565564925,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.812485659199502
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "transmil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.008593276862285837,
+        "auroc": 0.003363469294832999
+      },
+      "source": "dinov2_vitb14",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49421523743713625,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.5028085142994221
+        },
+        "auroc": {
+          "cross_encoder": 0.809122189904669,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.812485659199502
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "auroc",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "raddino_vitb14",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.5028085142994221,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.5028085142994221
+        },
+        "auroc": {
+          "cross_encoder": 0.812485659199502,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.812485659199502
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.006559083170850244,
+        "auroc": 0.003902659560460875
+      },
+      "source": "simclr_clean",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46178946717103453,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.4683485503418848,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7899864397988371,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.793889099359298,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "dinov2_vitb14",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4683485503418848,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.4683485503418848,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.793889099359298,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.793889099359298,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.004142174342366245,
+        "auroc": 0.0007775011733998083
+      },
+      "source": "raddino_vitb14",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46420637599951853,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.4683485503418848,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7931115981858982,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.793889099359298,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.004142174342366245,
+        "auroc": 0.0007775011733998083
+      },
+      "source": "dinov3_vitl16",
+      "target": "imagenet_resnet50",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.46420637599951853,
+          "mean_pooling": 0.45003575524743866,
+          "target_specific": 0.4683485503418848,
+          "universal": 0.46420637599951853,
+          "universal_leave_target_out": 0.46420637599951853
+        },
+        "auroc": {
+          "cross_encoder": 0.7931115981858982,
+          "mean_pooling": 0.7857417230992428,
+          "target_specific": 0.793889099359298,
+          "universal": 0.7931115981858982,
+          "universal_leave_target_out": 0.7931115981858982
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": -0.002624617009615582,
+        "auroc": 8.380323935108791e-05
+      },
+      "source": "imagenet_resnet50",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.45006918603719426,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7793892578615241,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": -0.002624617009615582,
+        "auroc": 8.380323935108791e-05
+      },
+      "source": "dinov2_vitb14",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.45006918603719426,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7793892578615241,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0030948983202670477,
+        "auroc": 0.0028723404286704612
+      },
+      "source": "raddino_vitb14",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.44434967070731163,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7766007206722048,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "temporal_cnn",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0030948983202670477,
+        "auroc": 0.0028723404286704612
+      },
+      "source": "dinov3_vitl16",
+      "target": "simclr_clean",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.44434967070731163,
+          "mean_pooling": 0.43674642506556427,
+          "target_specific": 0.4474445690275787,
+          "universal": 0.44434967070731163,
+          "universal_leave_target_out": 0.44434967070731163
+        },
+        "auroc": {
+          "cross_encoder": 0.7766007206722048,
+          "mean_pooling": 0.7747695537440853,
+          "target_specific": 0.7794730611008752,
+          "universal": 0.7766007206722048,
+          "universal_leave_target_out": 0.7766007206722048
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "imagenet_resnet50",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4868314245666235,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.4868314245666235,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8031456106788034,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8031456106788034,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.005633610425784363,
+        "auroc": 0.0028604769949104325
+      },
+      "source": "simclr_clean",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.4811978141408391,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.4868314245666235,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.800285133683893,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8031456106788034,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": -0.0008136228849455196,
+        "auroc": -8.74351006787677e-05
+      },
+      "source": "raddino_vitb14",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.487645047451569,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.4868314245666235,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8032330457794822,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8031456106788034,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "bigru",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "dtfd_mil"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": -0.0008136228849455196,
+        "auroc": -8.74351006787677e-05
+      },
+      "source": "dinov3_vitl16",
+      "target": "dinov2_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.487645047451569,
+          "mean_pooling": 0.4771769904814687,
+          "target_specific": 0.4868314245666235,
+          "universal": 0.487645047451569,
+          "universal_leave_target_out": 0.487645047451569
+        },
+        "auroc": {
+          "cross_encoder": 0.8032330457794822,
+          "mean_pooling": 0.7968082175254296,
+          "target_specific": 0.8031456106788034,
+          "universal": 0.8032330457794822,
+          "universal_leave_target_out": 0.8032330457794822
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.009494276063129636,
+        "auroc": 0.004382342555603436
+      },
+      "source": "imagenet_resnet50",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49777579964151936,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8083854411027777,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.014506053909155547,
+        "auroc": 0.00817211142007479
+      },
+      "source": "simclr_clean",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49276402179549345,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8045956722383063,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.009494276063129636,
+        "auroc": 0.004382342555603436
+      },
+      "source": "dinov2_vitb14",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49777579964151936,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8083854411027777,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "dinov3_vitl16",
+      "target": "raddino_vitb14",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.507270075704649,
+          "mean_pooling": 0.4760167176502022,
+          "target_specific": 0.507270075704649,
+          "universal": 0.507270075704649,
+          "universal_leave_target_out": 0.49777579964151936
+        },
+        "auroc": {
+          "cross_encoder": 0.8127677836583811,
+          "mean_pooling": 0.798176238161403,
+          "target_specific": 0.8127677836583811,
+          "universal": 0.8127677836583811,
+          "universal_leave_target_out": 0.8083854411027777
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.00660215638927214,
+        "auroc": 0.0037370592975437544
+      },
+      "source": "imagenet_resnet50",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49620635791014994,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.49620635791014994
+        },
+        "auroc": {
+          "cross_encoder": 0.8087485999019582,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.8087485999019582
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "temporal_cnn",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.008430885926904108,
+        "auroc": 0.0034659026430094997
+      },
+      "source": "simclr_clean",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.494377628372518,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.49620635791014994
+        },
+        "auroc": {
+          "cross_encoder": 0.8090197565564925,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.8087485999019582
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "bigru",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.00660215638927214,
+        "auroc": 0.0037370592975437544
+      },
+      "source": "dinov2_vitb14",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.49620635791014994,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.49620635791014994
+        },
+        "auroc": {
+          "cross_encoder": 0.8087485999019582,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.8087485999019582
+        }
+      }
+    },
+    {
+      "choices": {
+        "cross_encoder": "dtfd_mil",
+        "mean_pooling": "mean_pooling",
+        "target_specific": "dtfd_mil",
+        "universal": "dtfd_mil",
+        "universal_leave_target_out": "bigru"
+      },
+      "selection_metric": "ap",
+      "signed_gap": {
+        "ap": 0.0,
+        "auroc": 0.0
+      },
+      "source": "raddino_vitb14",
+      "target": "dinov3_vitl16",
+      "test": {
+        "ap": {
+          "cross_encoder": 0.5028085142994221,
+          "mean_pooling": 0.4728391165188513,
+          "target_specific": 0.5028085142994221,
+          "universal": 0.5028085142994221,
+          "universal_leave_target_out": 0.49620635791014994
+        },
+        "auroc": {
+          "cross_encoder": 0.812485659199502,
+          "mean_pooling": 0.7995794830804269,
+          "target_specific": 0.812485659199502,
+          "universal": 0.812485659199502,
+          "universal_leave_target_out": 0.8087485999019582
+        }
+      }
+    }
+  ],
+  "transfer_summary": {
+    "ap": {
+      "all": {
+        "ap": {
+          "max": 0.014506053909155547,
+          "mean": 0.0037460081936821097,
+          "median": 0.0036185363313166463,
+          "min": -0.002624617009615582,
+          "n_pairs": 20,
+          "negative_pairs": 4
+        },
+        "auroc": {
+          "max": 0.00817211142007479,
+          "mean": 0.002096618690311758,
+          "median": 0.0018189890841551204,
+          "min": -8.74351006787677e-05,
+          "n_pairs": 20,
+          "negative_pairs": 2
+        }
+      },
+      "no_simclr": {
+        "ap": {
+          "max": 0.009494276063129636,
+          "mean": 0.0032374973183037503,
+          "median": 0.0020710871711831225,
+          "min": -0.0008136228849455196,
+          "n_pairs": 12,
+          "negative_pairs": 2
+        },
+        "auroc": {
+          "max": 0.004382342555603436,
+          "mean": 0.0014682446543113719,
+          "median": 0.00038875058669990414,
+          "min": -8.74351006787677e-05,
+          "n_pairs": 12,
+          "negative_pairs": 2
+        }
+      }
+    },
+    "auroc": {
+      "all": {
+        "ap": {
+          "max": 0.014506053909155547,
+          "mean": 0.002229665864286581,
+          "median": 0.0,
+          "min": -0.005178394151196086,
+          "n_pairs": 20,
+          "negative_pairs": 5
+        },
+        "auroc": {
+          "max": 0.00817211142007479,
+          "mean": 0.0018007258010494854,
+          "median": 0.001060772088137485,
+          "min": -0.00030591107420752106,
+          "n_pairs": 20,
+          "negative_pairs": 1
+        }
+      },
+      "no_simclr": {
+        "ap": {
+          "max": 0.008593276862285837,
+          "mean": 0.0004826054755184504,
+          "median": 0.0,
+          "min": -0.005178394151196086,
+          "n_pairs": 12,
+          "negative_pairs": 4
+        },
+        "auroc": {
+          "max": 0.003363469294832999,
+          "mean": 0.0006913482603645807,
+          "median": 0.0,
+          "min": -0.00030591107420752106,
+          "n_pairs": 12,
+          "negative_pairs": 1
+        }
+      }
+    }
+  },
+  "validation_choices": {
+    "ap": {
+      "leave_target_out": {
+        "dinov2_vitb14": "dtfd_mil",
+        "dinov3_vitl16": "bigru",
+        "imagenet_resnet50": "dtfd_mil",
+        "raddino_vitb14": "bigru",
+        "simclr_clean": "dtfd_mil"
+      },
+      "target": {
+        "dinov2_vitb14": "bigru",
+        "dinov3_vitl16": "dtfd_mil",
+        "imagenet_resnet50": "bigru",
+        "raddino_vitb14": "dtfd_mil",
+        "simclr_clean": "temporal_cnn"
+      },
+      "universal": "dtfd_mil"
+    },
+    "auroc": {
+      "leave_target_out": {
+        "dinov2_vitb14": "dtfd_mil",
+        "dinov3_vitl16": "dtfd_mil",
+        "imagenet_resnet50": "dtfd_mil",
+        "raddino_vitb14": "bigru",
+        "simclr_clean": "dtfd_mil"
+      },
+      "target": {
+        "dinov2_vitb14": "transmil",
+        "dinov3_vitl16": "dtfd_mil",
+        "imagenet_resnet50": "dtfd_mil",
+        "raddino_vitb14": "dtfd_mil",
+        "simclr_clean": "temporal_cnn"
+      },
+      "universal": "dtfd_mil"
+    }
+  }
+}

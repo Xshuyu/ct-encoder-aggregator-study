@@ -1,0 +1,22 @@
+{
+  "architecture": "ResNet-50 ImageNet-1k V1",
+  "batch_size": 128,
+  "clean_driver_sha256": "5bb4e62cd4ee97002bf561915492d868e47676172d1af0e86454c1e3e4a59f1f",
+  "contains_identifiers": false,
+  "fit_examinations": 16917,
+  "gpu_seconds_hard_cap": 28800,
+  "max_epochs": 50,
+  "objective": "symmetric NT-Xent",
+  "official_patients_in_fit_or_selection": 0,
+  "output_bytes_hard_cap": 25000000000,
+  "patience": 10,
+  "protocol": "SimCLR-CT-Clean",
+  "seed": 7,
+  "selection_examinations": 2985,
+  "source_engine_sha256": "df23121d71e325bf9b82fbcd73a8c28a3d677cd27429dfde0be8f948accdb9bc",
+  "split_audit_sha256": "2471aa7229ec0b70b2a02f42758dabb53877d26a3840260a63e8d6bdf889be81",
+  "status": "running",
+  "temperature": 0.2,
+  "test_patients_in_fit_or_selection": 0,
+  "three_window_input": true
+}

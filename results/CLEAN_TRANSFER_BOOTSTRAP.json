@@ -1,0 +1,736 @@
+{
+  "bootstrap_seed": 20261225,
+  "contains_identifiers": false,
+  "directed_pairs": [
+    {
+      "ap": {
+        "ci_high": 0.009024646133184433,
+        "ci_low": -0.003540851920843124,
+        "point": 0.002416908828483999
+      },
+      "auroc": {
+        "ci_high": 0.006041903793811797,
+        "ci_low": 0.000199522078037262,
+        "point": 0.0031251583870610666
+      },
+      "source": "simclr_clean",
+      "source_aggregator": "temporal_cnn",
+      "target": "imagenet_resnet50",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.002234807610511773,
+        "ci_low": -0.01133112981915474,
+        "point": -0.005178394151196086
+      },
+      "auroc": {
+        "ci_high": 0.0025930553674697876,
+        "ci_low": -0.0033971458673477174,
+        "point": -0.00030591107420752106
+      },
+      "source": "dinov2_vitb14",
+      "source_aggregator": "transmil",
+      "target": "imagenet_resnet50",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "raddino_vitb14",
+      "source_aggregator": "dtfd_mil",
+      "target": "imagenet_resnet50",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "dinov3_vitl16",
+      "source_aggregator": "dtfd_mil",
+      "target": "imagenet_resnet50",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.009039850533008568,
+        "ci_low": -0.0025697514414787293,
+        "point": 0.0030948983202670477
+      },
+      "auroc": {
+        "ci_high": 0.005909024178981779,
+        "ci_low": -5.1306188106536864e-05,
+        "point": 0.0028723404286704612
+      },
+      "source": "imagenet_resnet50",
+      "source_aggregator": "dtfd_mil",
+      "target": "simclr_clean",
+      "target_aggregator": "temporal_cnn"
+    },
+    {
+      "ap": {
+        "ci_high": 0.005125442892312999,
+        "ci_low": -0.005659135431051255,
+        "point": -0.00021667891713411658
+      },
+      "auroc": {
+        "ci_high": 0.0027481704950332625,
+        "ci_low": -0.002071391046047211,
+        "point": 0.00032945897673131164
+      },
+      "source": "dinov2_vitb14",
+      "source_aggregator": "transmil",
+      "target": "simclr_clean",
+      "target_aggregator": "temporal_cnn"
+    },
+    {
+      "ap": {
+        "ci_high": 0.009039850533008568,
+        "ci_low": -0.0025697514414787293,
+        "point": 0.0030948983202670477
+      },
+      "auroc": {
+        "ci_high": 0.005909024178981779,
+        "ci_low": -5.1306188106536864e-05,
+        "point": 0.0028723404286704612
+      },
+      "source": "raddino_vitb14",
+      "source_aggregator": "dtfd_mil",
+      "target": "simclr_clean",
+      "target_aggregator": "temporal_cnn"
+    },
+    {
+      "ap": {
+        "ci_high": 0.009039850533008568,
+        "ci_low": -0.0025697514414787293,
+        "point": 0.0030948983202670477
+      },
+      "auroc": {
+        "ci_high": 0.005909024178981779,
+        "ci_low": -5.1306188106536864e-05,
+        "point": 0.0028723404286704612
+      },
+      "source": "dinov3_vitl16",
+      "source_aggregator": "dtfd_mil",
+      "target": "simclr_clean",
+      "target_aggregator": "temporal_cnn"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0037308797240257195,
+        "ci_low": -0.008358052372932434,
+        "point": -0.0020670464394303423
+      },
+      "auroc": {
+        "ci_high": 0.003989891707897186,
+        "ci_low": -0.0017806589603424072,
+        "point": 0.001060772088137485
+      },
+      "source": "imagenet_resnet50",
+      "source_aggregator": "dtfd_mil",
+      "target": "dinov2_vitb14",
+      "target_aggregator": "transmil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.010964860022068021,
+        "ci_low": -0.002242160588502884,
+        "point": 0.004380186871299541
+      },
+      "auroc": {
+        "ci_high": 0.007192794978618619,
+        "ci_low": 0.0010565176606178283,
+        "point": 0.004008684183726685
+      },
+      "source": "simclr_clean",
+      "source_aggregator": "temporal_cnn",
+      "target": "dinov2_vitb14",
+      "target_aggregator": "transmil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0037308797240257195,
+        "ci_low": -0.008358052372932434,
+        "point": -0.0020670464394303423
+      },
+      "auroc": {
+        "ci_high": 0.003989891707897186,
+        "ci_low": -0.0017806589603424072,
+        "point": 0.001060772088137485
+      },
+      "source": "raddino_vitb14",
+      "source_aggregator": "dtfd_mil",
+      "target": "dinov2_vitb14",
+      "target_aggregator": "transmil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0037308797240257195,
+        "ci_low": -0.008358052372932434,
+        "point": -0.0020670464394303423
+      },
+      "auroc": {
+        "ci_high": 0.003989891707897186,
+        "ci_low": -0.0017806589603424072,
+        "point": 0.001060772088137485
+      },
+      "source": "dinov3_vitl16",
+      "source_aggregator": "dtfd_mil",
+      "target": "dinov2_vitb14",
+      "target_aggregator": "transmil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "imagenet_resnet50",
+      "source_aggregator": "dtfd_mil",
+      "target": "raddino_vitb14",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.02058571651577949,
+        "ci_low": 0.008778136223554611,
+        "point": 0.014506053909155547
+      },
+      "auroc": {
+        "ci_high": 0.011040967702865598,
+        "ci_low": 0.005345043540000915,
+        "point": 0.00817211142007479
+      },
+      "source": "simclr_clean",
+      "source_aggregator": "temporal_cnn",
+      "target": "raddino_vitb14",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.014492554962635039,
+        "ci_low": 0.002828942984342575,
+        "point": 0.00857752231342268
+      },
+      "auroc": {
+        "ci_high": 0.004707880318164825,
+        "ci_low": -0.0005708232522010803,
+        "point": 0.0020563046393370366
+      },
+      "source": "dinov2_vitb14",
+      "source_aggregator": "transmil",
+      "target": "raddino_vitb14",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "dinov3_vitl16",
+      "source_aggregator": "dtfd_mil",
+      "target": "raddino_vitb14",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "imagenet_resnet50",
+      "source_aggregator": "dtfd_mil",
+      "target": "dinov3_vitl16",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.013942079246044159,
+        "ci_low": 0.0025508441030979156,
+        "point": 0.008430885926904108
+      },
+      "auroc": {
+        "ci_high": 0.006005245447158813,
+        "ci_low": 0.0005712628364562989,
+        "point": 0.0034659026430094997
+      },
+      "source": "simclr_clean",
+      "source_aggregator": "temporal_cnn",
+      "target": "dinov3_vitl16",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.01567194908857345,
+        "ci_low": 0.001719619333744049,
+        "point": 0.008593276862285837
+      },
+      "auroc": {
+        "ci_high": 0.006461919844150541,
+        "ci_low": 4.290640354156494e-05,
+        "point": 0.003363469294832999
+      },
+      "source": "dinov2_vitb14",
+      "source_aggregator": "transmil",
+      "target": "dinov3_vitl16",
+      "target_aggregator": "dtfd_mil"
+    },
+    {
+      "ap": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "auroc": {
+        "ci_high": 0.0,
+        "ci_low": 0.0,
+        "point": 0.0
+      },
+      "source": "raddino_vitb14",
+      "source_aggregator": "dtfd_mil",
+      "target": "dinov3_vitl16",
+      "target_aggregator": "dtfd_mil"
+    }
+  ],
+  "invalid_draws_rejected": 0,
+  "needed_methods": [
+    "mean_pooling",
+    "gated_abmil",
+    "transmil",
+    "dtfd_mil",
+    "triwin_context_mil",
+    "bilstm",
+    "bigru",
+    "temporal_cnn",
+    "axial_transformer"
+  ],
+  "patients": 1843,
+  "predictions_exported": false,
+  "resamples": 2000,
+  "selection_choices": {
+    "leave_target_out": {
+      "dinov2_vitb14": "dtfd_mil",
+      "dinov3_vitl16": "dtfd_mil",
+      "imagenet_resnet50": "dtfd_mil",
+      "raddino_vitb14": "bigru",
+      "simclr_clean": "dtfd_mil"
+    },
+    "target": {
+      "dinov2_vitb14": "transmil",
+      "dinov3_vitl16": "dtfd_mil",
+      "imagenet_resnet50": "dtfd_mil",
+      "raddino_vitb14": "dtfd_mil",
+      "simclr_clean": "temporal_cnn"
+    },
+    "tie_rule": "first aggregator in fixed AGGREGATORS order",
+    "universal": "dtfd_mil"
+  },
+  "selection_metric": "internal_validation_auroc",
+  "status": "completed",
+  "strategies": {
+    "dinov2_vitb14": {
+      "leave_target_out": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5056384995579719,
+          "ci_low": 0.4741352379322052,
+          "point": 0.487645047451569
+        },
+        "auroc": {
+          "ci_high": 0.810513111948967,
+          "ci_low": 0.7959150329232216,
+          "point": 0.8032330457794822
+        }
+      },
+      "mean_pooling": {
+        "aggregator": "mean_pooling",
+        "ap": {
+          "ci_high": 0.4943123936653137,
+          "ci_low": 0.46472796723246573,
+          "point": 0.4771769904814687
+        },
+        "auroc": {
+          "ci_high": 0.8039146468043328,
+          "ci_low": 0.7891819655895234,
+          "point": 0.7968082175254296
+        }
+      },
+      "target_specific": {
+        "aggregator": "transmil",
+        "ap": {
+          "ci_high": 0.502544929087162,
+          "ci_low": 0.4723464988172054,
+          "point": 0.48557800101213866
+        },
+        "auroc": {
+          "ci_high": 0.8112531766295433,
+          "ci_low": 0.7971374109387398,
+          "point": 0.8042938178676197
+        }
+      },
+      "universal": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5056384995579719,
+          "ci_low": 0.4741352379322052,
+          "point": 0.487645047451569
+        },
+        "auroc": {
+          "ci_high": 0.810513111948967,
+          "ci_low": 0.7959150329232216,
+          "point": 0.8032330457794822
+        }
+      }
+    },
+    "dinov3_vitl16": {
+      "leave_target_out": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5212745025753974,
+          "ci_low": 0.4880220040678978,
+          "point": 0.5028085142994221
+        },
+        "auroc": {
+          "ci_high": 0.8192018315196037,
+          "ci_low": 0.8052466496825218,
+          "point": 0.812485659199502
+        }
+      },
+      "mean_pooling": {
+        "aggregator": "mean_pooling",
+        "ap": {
+          "ci_high": 0.4905369333922863,
+          "ci_low": 0.460642196983099,
+          "point": 0.4728391165188513
+        },
+        "auroc": {
+          "ci_high": 0.8063815355300903,
+          "ci_low": 0.7921003520488739,
+          "point": 0.7995794830804269
+        }
+      },
+      "target_specific": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5212745025753974,
+          "ci_low": 0.4880220040678978,
+          "point": 0.5028085142994221
+        },
+        "auroc": {
+          "ci_high": 0.8192018315196037,
+          "ci_low": 0.8052466496825218,
+          "point": 0.812485659199502
+        }
+      },
+      "universal": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5212745025753974,
+          "ci_low": 0.4880220040678978,
+          "point": 0.5028085142994221
+        },
+        "auroc": {
+          "ci_high": 0.8192018315196037,
+          "ci_low": 0.8052466496825218,
+          "point": 0.812485659199502
+        }
+      }
+    },
+    "imagenet_resnet50": {
+      "leave_target_out": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.4817501299083233,
+          "ci_low": 0.45133918821811675,
+          "point": 0.46420637599951853
+        },
+        "auroc": {
+          "ci_high": 0.8001869291067123,
+          "ci_low": 0.7854028925299644,
+          "point": 0.7931115981858982
+        }
+      },
+      "mean_pooling": {
+        "aggregator": "mean_pooling",
+        "ap": {
+          "ci_high": 0.46813626289367677,
+          "ci_low": 0.437216279655695,
+          "point": 0.45003575524743866
+        },
+        "auroc": {
+          "ci_high": 0.7928735703229904,
+          "ci_low": 0.7779739275574684,
+          "point": 0.7857417230992428
+        }
+      },
+      "target_specific": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.4817501299083233,
+          "ci_low": 0.45133918821811675,
+          "point": 0.46420637599951853
+        },
+        "auroc": {
+          "ci_high": 0.8001869291067123,
+          "ci_low": 0.7854028925299644,
+          "point": 0.7931115981858982
+        }
+      },
+      "universal": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.4817501299083233,
+          "ci_low": 0.45133918821811675,
+          "point": 0.46420637599951853
+        },
+        "auroc": {
+          "ci_high": 0.8001869291067123,
+          "ci_low": 0.7854028925299644,
+          "point": 0.7931115981858982
+        }
+      }
+    },
+    "raddino_vitb14": {
+      "leave_target_out": {
+        "aggregator": "bigru",
+        "ap": {
+          "ci_high": 0.5152096509933471,
+          "ci_low": 0.4845695734024048,
+          "point": 0.49777579964151936
+        },
+        "auroc": {
+          "ci_high": 0.814819048345089,
+          "ci_low": 0.8014490276575088,
+          "point": 0.8083854411027777
+        }
+      },
+      "mean_pooling": {
+        "aggregator": "mean_pooling",
+        "ap": {
+          "ci_high": 0.49399056285619736,
+          "ci_low": 0.46333061158657074,
+          "point": 0.4760167176502022
+        },
+        "auroc": {
+          "ci_high": 0.8052442654967308,
+          "ci_low": 0.7908910706639289,
+          "point": 0.798176238161403
+        }
+      },
+      "target_specific": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5257772564888,
+          "ci_low": 0.49334181621670725,
+          "point": 0.507270075704649
+        },
+        "auroc": {
+          "ci_high": 0.8194794476032257,
+          "ci_low": 0.805575755238533,
+          "point": 0.8127677836583811
+        }
+      },
+      "universal": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.5257772564888,
+          "ci_low": 0.49334181621670725,
+          "point": 0.507270075704649
+        },
+        "auroc": {
+          "ci_high": 0.8194794476032257,
+          "ci_low": 0.805575755238533,
+          "point": 0.8127677836583811
+        }
+      }
+    },
+    "simclr_clean": {
+      "leave_target_out": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.46230152025818827,
+          "ci_low": 0.4320748172700405,
+          "point": 0.44434967070731163
+        },
+        "auroc": {
+          "ci_high": 0.7840233191847801,
+          "ci_low": 0.7686839997768402,
+          "point": 0.7766007206722048
+        }
+      },
+      "mean_pooling": {
+        "aggregator": "mean_pooling",
+        "ap": {
+          "ci_high": 0.4541597135365009,
+          "ci_low": 0.42468971461057664,
+          "point": 0.43674642506556427
+        },
+        "auroc": {
+          "ci_high": 0.7820437520742416,
+          "ci_low": 0.7670570388436317,
+          "point": 0.7747695537440853
+        }
+      },
+      "target_specific": {
+        "aggregator": "temporal_cnn",
+        "ap": {
+          "ci_high": 0.4645221099257469,
+          "ci_low": 0.43502743542194366,
+          "point": 0.4474445690275787
+        },
+        "auroc": {
+          "ci_high": 0.7867344424128533,
+          "ci_low": 0.7718671843409538,
+          "point": 0.7794730611008752
+        }
+      },
+      "universal": {
+        "aggregator": "dtfd_mil",
+        "ap": {
+          "ci_high": 0.46230152025818827,
+          "ci_low": 0.4320748172700405,
+          "point": 0.44434967070731163
+        },
+        "auroc": {
+          "ci_high": 0.7840233191847801,
+          "ci_low": 0.7686839997768402,
+          "point": 0.7766007206722048
+        }
+      }
+    }
+  },
+  "summaries": {
+    "all": {
+      "ap": {
+        "directed_pairs": 20,
+        "maximum": {
+          "ci_high": 0.02058571651577949,
+          "ci_low": 0.009373146295547485,
+          "point": 0.014506053909155547
+        },
+        "mean": {
+          "ci_high": 0.003949528152588755,
+          "ci_low": 0.0005715640523703769,
+          "point": 0.002229665864286581
+        },
+        "median": {
+          "ci_high": 0.0031161338090896586,
+          "ci_low": 0.0,
+          "point": 0.0
+        },
+        "minimum": {
+          "ci_high": -0.0014041356742382106,
+          "ci_low": -0.011418729275465011,
+          "point": -0.005178394151196086
+        },
+        "negative_point_pairs": 5
+      },
+      "auroc": {
+        "directed_pairs": 20,
+        "maximum": {
+          "ci_high": 0.011040967702865598,
+          "ci_low": 0.005472347140312195,
+          "point": 0.00817211142007479
+        },
+        "mean": {
+          "ci_high": 0.0026159064786043015,
+          "ci_low": 0.001010713106370531,
+          "point": 0.0018007258010494854
+        },
+        "median": {
+          "ci_high": 0.0027569249272346484,
+          "ci_low": 0.0,
+          "point": 0.001060772088137485
+        },
+        "minimum": {
+          "ci_high": 0.0,
+          "ci_low": -0.0034394726157188416,
+          "point": -0.00030591107420752106
+        },
+        "negative_point_pairs": 1
+      }
+    },
+    "no_simclr": {
+      "ap": {
+        "directed_pairs": 12,
+        "maximum": {
+          "ci_high": 0.01608564406633377,
+          "ci_low": 0.004792843759059906,
+          "point": 0.008593276862285837
+        },
+        "mean": {
+          "ci_high": 0.0021840502799022944,
+          "ci_low": -0.0012247674399986862,
+          "point": 0.0004826054755184504
+        },
+        "median": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "point": 0.0
+        },
+        "minimum": {
+          "ci_high": -0.0006265535950660716,
+          "ci_low": -0.011418729275465011,
+          "point": -0.005178394151196086
+        },
+        "negative_point_pairs": 4
+      },
+      "auroc": {
+        "directed_pairs": 12,
+        "maximum": {
+          "ci_high": 0.0064894512295722954,
+          "ci_low": 0.0015587747097015382,
+          "point": 0.003363469294832999
+        },
+        "mean": {
+          "ci_high": 0.0014409508556127548,
+          "ci_low": -6.914001969562377e-05,
+          "point": 0.0006913482603645807
+        },
+        "median": {
+          "ci_high": 0.0007057473063468928,
+          "ci_low": 0.0,
+          "point": 0.0
+        },
+        "minimum": {
+          "ci_high": 0.0,
+          "ci_low": -0.0034394726157188416,
+          "point": -0.00030591107420752106
+        },
+        "negative_point_pairs": 1
+      }
+    }
+  },
+  "test_examinations": 2216
+}
